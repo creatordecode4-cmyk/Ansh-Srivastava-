@@ -103,6 +103,16 @@ export const site = {
       thumbnail: "/thumbs/ember-promo.jpg",
     },
     {
+      title: "ROAM — SaaS Motion Promo",
+      category: "Motion Graphics",
+      orientation: "horizontal",
+      short: "SaaS-style motion-graphics promo for a product called ROAM.",
+      description:
+        "A SaaS-style motion-graphics promo for a product called ROAM, built with UI animation and smooth transitions.",
+      videoUrl: "https://drive.google.com/file/d/1lugyuEZuwWe9XrHTStsaeX5AC1kF8-v4/view",
+      thumbnail: "",
+    },
+    {
       title: "Wispr Flow — Unofficial Spec Ad",
       category: "Motion Graphics",
       orientation: "horizontal",
@@ -188,6 +198,17 @@ export const site = {
       thumbnail: "/posters/3d-palace.jpg",
     },
     {
+      title: "Podcast Re-edit",
+      category: "Podcast",
+      orientation: "horizontal",
+      short: "A podcast episode re-edited with tighter pacing and cleaner cuts.",
+      description:
+        "A re-edit of a podcast episode, cutting it into a tighter, easier-to-watch version.",
+      credit: "Re-edit.",
+      videoUrl: "https://drive.google.com/file/d/1nAtKIRIGwsePikB9cmv1tReC-12XcJan/view",
+      thumbnail: "",
+    },
+    {
       title: "Podcast Intro — Hinglish Motion Edit",
       category: "Podcast",
       orientation: "horizontal",
@@ -271,7 +292,7 @@ export const site = {
   // ---------- CONTACT ----------
   contact: {
     heading: ["Let's create", "something", "extraordinary"],
-    text: "I'm currently available for freelance projects and collaborations.",
+    text: "I'm currently available for freelance projects and collaborations. New clients can start with a small paid first project.",
     email: EMAIL, //                            (set at the top of this file)
     emailSubject: EMAIL_SUBJECT,
     location: "", //                            <-- optional: your city (leave "" to hide)
