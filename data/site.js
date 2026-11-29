@@ -70,15 +70,15 @@ export const site = {
   //   Your own image: put it in /public/thumbs/ and write "/thumbs/my-image.jpg"
   videos: [
     {
-      title: "Edited with Claude — Hinglish Motion Video",
+      title: "Flow Music: A Song from One Prompt — Hinglish Reel",
       category: "Motion Graphics",
-      orientation: "horizontal",
-      short: "Hinglish face-cam video with motion graphics, 100% edited with Claude.",
+      orientation: "vertical",
+      short: "Hinglish face-cam reel with purple motion graphics on making a song with Flow Music.",
       description:
-        "A Hinglish face-cam video packed with motion graphics: animated UI cards, percentage counters, a 3D mic, toggles and kinetic captions about making AI edits that don't feel AI-made. 100% edited with Claude, as shown in the video.",
-      credit: "Own edit. Edited with Claude.",
-      videoUrl: "/videos/claude-edit.mp4",
-      thumbnail: "/posters/claude-edit.jpg",
+        "A Hinglish face-cam reel showing how I made a full song from a single prompt with Flow Music, step by step. Purple motion graphics throughout: toggle cards, a prompt bar, lyrics/beat/style panels, step trackers and music-app icons, with kinetic captions.",
+      credit: "Own edit.",
+      videoUrl: "/videos/flow-music-reel.mp4",
+      thumbnail: "/posters/flow-music-reel.jpg",
     },
     {
       title: "Orbit — AI App Promo",
