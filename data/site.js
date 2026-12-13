@@ -147,36 +147,6 @@ export const site = {
       thumbnail: "/thumbs/ai-agent-reel.jpg",
     },
     {
-      title: "2D Animation Story: Re-edit",
-      category: "2D Animation",
-      orientation: "vertical",
-      description:
-        "A vertical story video mixing live-action clips with 2D cartoon-style scenes. My re-edit: pacing, scene transitions and captions. Original concept by @Abhay.create.",
-      credit: "Re-edit. Original: @Abhay.create",
-      videoUrl: "/videos/2d-animation.mp4",
-      thumbnail: "/posters/2d-animation.jpg",
-    },
-    {
-      title: "2D Animation Story #2: Re-edit",
-      category: "2D Animation",
-      orientation: "vertical",
-      description:
-        "A vertical story video mixing face-cam clips with 2D cartoon-style scenes: a studio stage, colourful street scenes, an office and money and growth graphics. My re-edit: pacing, scene transitions and captions. Original concept by @Abhay.create.",
-      credit: "Re-edit. Original: @Abhay.create",
-      videoUrl: "/videos/2d-animation-2.mp4",
-      thumbnail: "/posters/2d-animation-2.jpg",
-    },
-    {
-      title: "SaaS Product Launch Motion",
-      category: "Motion Graphics",
-      orientation: "horizontal",
-      description:
-        "A dark, cinematic product-launch motion piece with 3D object reveals, UI screen animations and kinetic text. Style study inspired by modern AI product ads.",
-      credit: "Own edit. Unofficial spec ad for Google Gemini, not affiliated.",
-      videoUrl: "/videos/saas-motion.mp4",
-      thumbnail: "/posters/saas-motion.jpg",
-    },
-    {
       title: "Velvo Chocolate Cola — 3D Product Ad",
       category: "3D Animation",
       orientation: "horizontal",
@@ -186,17 +156,6 @@ export const site = {
       credit: "Own 3D animation. Concept ad, not a client project.",
       videoUrl: "/videos/3d-chocolate-ad.mp4",
       thumbnail: "/posters/3d-chocolate-ad.jpg",
-    },
-    {
-      title: "Desert Car Chase — 3D Animation",
-      category: "3D Animation",
-      orientation: "horizontal",
-      short: "3D car chase: a red sports car and a police car on a desert highway.",
-      description:
-        "A 20-second 3D animated car chase: a red sports car speeds down a desert highway with a police car close behind. Fast and dramatic, with low tracking shots, side angles and a film-grain look.",
-      credit: "Own 3D animation.",
-      videoUrl: "/videos/3d-car-chase.mp4",
-      thumbnail: "/posters/3d-car-chase.jpg",
     },
     {
       title: "Royal Palace Courtyard — 3D Cinematic",
