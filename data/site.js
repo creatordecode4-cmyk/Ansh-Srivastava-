@@ -103,6 +103,18 @@ export const site = {
       thumbnail: "/thumbs/ember-promo.jpg",
     },
     {
+      title: "Gemini — Glass UI Spec Ad",
+      category: "Motion Graphics",
+      orientation: "horizontal",
+      short: "Sound-designed glass-UI promo: one prompt becomes a 30-day launch plan.",
+      description:
+        "A 30-second sound-designed motion promo in a glass-UI style. A typed prompt turns into a 30-day side-business launch plan, then the piece tours images, code, files and research on frosted glass cards with floating 3D orbs, and ends on the logo and a call to action.",
+      credit: "Own edit. Unofficial spec ad for Google Gemini, not affiliated.",
+      videoUrl: "/videos/gemini-glass-spec-ad.mp4",
+      preview: "/previews/gemini-glass.mp4",
+      thumbnail: "/thumbs/gemini-glass-spec-ad.jpg",
+    },
+    {
       title: "ROAM — SaaS Motion Promo",
       category: "Motion Graphics",
       orientation: "horizontal",
