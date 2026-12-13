@@ -92,6 +92,17 @@ export const site = {
       thumbnail: "/thumbs/orbit-promo.jpg",
     },
     {
+      title: "Aster — AI Assistant Ad",
+      category: "Motion Graphics",
+      orientation: "horizontal",
+      short: "30-second ad: glass chat UI over a sunset flower field.",
+      description:
+        "A 30-second sound-designed ad for an AI assistant called Aster. A café owner asks why sales dropped 30%, Aster thinks it through on frosted glass cards set over a live-action sunset flower field, and it ends on a glowing logo reveal.",
+      credit: "Own edit.",
+      videoUrl: "https://drive.google.com/file/d/1mrHkHFhsESO0ZLXtvECE_8Rch8g78NuG/view",
+      thumbnail: "/thumbs/aster-ad.jpg",
+    },
+    {
       title: "Ember — AI Assistant Promo",
       category: "Motion Graphics",
       orientation: "horizontal",
@@ -101,6 +112,17 @@ export const site = {
       videoUrl: "/videos/ember-promo.mp4",
       preview: "/previews/ember.mp4",
       thumbnail: "/thumbs/ember-promo.jpg",
+    },
+    {
+      title: "Nod — Personal Agent Explainer",
+      category: "Motion Graphics",
+      orientation: "horizontal",
+      short: "SaaS product explainer for a personal AI agent, with sound design.",
+      description:
+        "A sound-designed SaaS explainer for a personal AI agent called Nod that books tables, replies to client emails and orders groceries on your behalf. Soft lavender 3D scenes, glass UI cards and clear step-by-step setup options.",
+      credit: "Own edit.",
+      videoUrl: "https://drive.google.com/file/d/1GcAzZGcrSeGGAk4jhalGcO1DX8yhc7ro/view",
+      thumbnail: "/thumbs/nod-explainer.jpg",
     },
     {
       title: "Gemini — Glass UI Spec Ad",
