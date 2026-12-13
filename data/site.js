@@ -158,6 +158,16 @@ export const site = {
       thumbnail: "/thumbs/wispr-flow-spec-ad.jpg",
     },
     {
+      title: "SaaS Product Launch Motion",
+      category: "Motion Graphics",
+      orientation: "horizontal",
+      description:
+        "A dark, cinematic product-launch motion piece with 3D object reveals, UI screen animations and kinetic text. Style study inspired by modern AI product ads.",
+      credit: "Own edit. Unofficial spec ad for Google Gemini, not affiliated.",
+      videoUrl: "/videos/saas-motion.mp4",
+      thumbnail: "/posters/saas-motion.jpg",
+    },
+    {
       title: "AI Agents Explained — Hinglish Reel",
       category: "Motion Graphics",
       orientation: "vertical",
