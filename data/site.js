@@ -97,9 +97,9 @@ export const site = {
       orientation: "horizontal",
       short: "30-second ad: glass chat UI over a sunset flower field.",
       description:
-        "A 30-second sound-designed ad for an AI assistant called Aster. A café owner asks why sales dropped 30%, Aster thinks it through on frosted glass cards set over a live-action sunset flower field, and it ends on a glowing logo reveal.",
+        "A 30-second ad with full sound design and SFX for an AI assistant called Aster. A café owner asks why sales dropped 30%, Aster thinks it through on frosted glass cards set over a live-action sunset flower field, and it ends on a glowing logo reveal.",
       credit: "Own edit.",
-      videoUrl: "https://drive.google.com/file/d/1mrHkHFhsESO0ZLXtvECE_8Rch8g78NuG/view",
+      videoUrl: "https://drive.google.com/file/d/1siZJb91w-6d0dU14xO93VPZBcX41mDVG/view",
       thumbnail: "/thumbs/aster-ad.jpg",
     },
     {
