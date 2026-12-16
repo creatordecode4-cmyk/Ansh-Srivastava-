@@ -180,7 +180,7 @@ export const site = {
     },
     {
       title: "PULSE — 3D Controller Ad",
-      category: "3D Animation",
+      category: "3D",
       orientation: "vertical",
       short: "Vertical 3D product ad: a game controller in blue neon light.",
       description:
@@ -191,7 +191,7 @@ export const site = {
     },
     {
       title: "Velvo Chocolate Cola — 3D Product Ad",
-      category: "3D Animation",
+      category: "3D",
       orientation: "horizontal",
       short: "3D product ad for a chocolate cola: bottle reveal, liquid chocolate and fizz.",
       description:
@@ -202,7 +202,7 @@ export const site = {
     },
     {
       title: "Royal Palace Courtyard — 3D Cinematic",
-      category: "3D Animation",
+      category: "3D",
       orientation: "horizontal",
       short: "Cinematic 3D flythrough of a Rajasthani-style palace courtyard in golden light.",
       description:

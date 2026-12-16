@@ -117,7 +117,7 @@ export default function Work() {
           role="group"
           aria-label="Filter videos by category"
           data-reveal
-          className="-mx-4 flex gap-2 overflow-x-auto px-4 py-2 sm:mx-0 sm:px-0"
+          className="flex flex-wrap gap-2 py-2"
         >
           {categories.map((c) => (
             <button
