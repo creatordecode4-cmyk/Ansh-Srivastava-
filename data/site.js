@@ -179,6 +179,17 @@ export const site = {
       thumbnail: "/thumbs/ai-agent-reel.jpg",
     },
     {
+      title: "PULSE — 3D Controller Ad",
+      category: "3D Animation",
+      orientation: "vertical",
+      short: "Vertical 3D product ad: a game controller in blue neon light.",
+      description:
+        "A 30-second vertical 3D product ad for a game controller called PULSE. The controller floats and turns through beams of blue neon light on a dark stage, with slow, dramatic camera moves built for Reels and Shorts.",
+      credit: "Own 3D animation.",
+      videoUrl: "https://drive.google.com/file/d/16wKqg0UZRiyUAbl7d1KQ2pgJjxtzuhOf/view",
+      thumbnail: "/thumbs/pulse-3d-ad.jpg",
+    },
+    {
       title: "Velvo Chocolate Cola — 3D Product Ad",
       category: "3D Animation",
       orientation: "horizontal",
