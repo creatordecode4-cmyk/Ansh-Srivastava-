@@ -13,7 +13,7 @@ export const site = {
   // ---------- BASIC INFO ----------
   name: "Ansh Srivastava",
   initials: "AS",
-  role: "Video Editor",
+  role: "3D Product Ads & Motion Graphics",
   // Your live address, used for Google / WhatsApp link previews.
   // On Vercel it is filled in automatically; set NEXT_PUBLIC_SITE_URL in Vercel to use a custom domain.
   url:
@@ -22,19 +22,19 @@ export const site = {
 
   // SEO (Google search + WhatsApp/Instagram link previews)
   seo: {
-    title: "Ansh Srivastava — Video Editor",
+    title: "Ansh Srivastava — 3D Product Ads & Motion Graphics",
     description:
-      "Video editor for documentaries, motion graphics, shorts and ads. I also design and build websites with React, Next.js and AI tools.", // <-- EDIT
+      "3D product ads for D2C brands, plus motion-graphics promos for SaaS and AI apps. Built for Reels and Meta ads. Ads start at ₹8,000.", // <-- EDIT
   },
 
   // ---------- HERO ----------
   hero: {
-    label: "Stories that move people",
-    heading: ["Video", "Editor"], // big heading, one word per line
+    label: "3D product ads for D2C brands",
+    heading: ["3D Ads", "& Motion"], // big heading, one word per line
     subtext:
-      "I edit engaging videos — documentaries, motion graphics, shorts and ads — and build websites using modern web tech and AI.",
+      "I make scroll-stopping 3D product ads for D2C brands, and motion-graphics promos for SaaS and AI apps. Built for Reels and Meta ads.",
     photo: "/profile.jpg", // to change the photo, overwrite public/profile.jpg (same name)
-    photoAlt: "Ansh Srivastava, video editor",
+    photoAlt: "Ansh Srivastava, 3D and motion-graphics ad editor",
     badgeTop: "Available for",
     badgeMain: "Freelance",
     badgeBottom: "Projects",
@@ -43,9 +43,9 @@ export const site = {
   // ---------- STATS (honest numbers only) ----------
   stats: [
     { value: "5+", label: "Years Editing", icon: "sparkle" },
-    { value: "3", label: "Skills: Editing · Web · AI", icon: "layers" },
+    { value: "3D", label: "Product Ads + Motion", icon: "layers" },
     { value: "Mobile", label: "First Workflow", icon: "phone" },
-    { value: "Open", label: "To First Clients", icon: "globe" },
+    { value: "₹8,000", label: "Starting Price per Ad", icon: "globe" },
   ],
 
   // ---------- WORK / VIDEOS ----------
@@ -69,6 +69,28 @@ export const site = {
   // thumbnail: optional. Leave "" for YouTube = auto thumbnail.
   //   Your own image: put it in /public/thumbs/ and write "/thumbs/my-image.jpg"
   videos: [
+    {
+      title: "PULSE — 3D Controller Ad",
+      category: "3D",
+      orientation: "vertical",
+      short: "Vertical 3D product ad: a game controller in blue neon light.",
+      description:
+        "A 30-second vertical 3D product ad for a game controller called PULSE. The controller floats and turns through beams of blue neon light on a dark stage, with slow, dramatic camera moves built for Reels and Shorts.",
+      credit: "Own 3D animation.",
+      videoUrl: "https://drive.google.com/file/d/16wKqg0UZRiyUAbl7d1KQ2pgJjxtzuhOf/view",
+      thumbnail: "/thumbs/pulse-3d-ad.jpg",
+    },
+    {
+      title: "Velvo Chocolate Cola — 3D Product Ad",
+      category: "3D",
+      orientation: "horizontal",
+      short: "3D product ad for a chocolate cola: bottle reveal, liquid chocolate and fizz.",
+      description:
+        "A 30-second 3D product ad for a chocolate cola called Velvo: a dark bottle reveal, flowing liquid chocolate, falling cocoa beans and rising bubbles, ending on the logo. Warm, premium and cinematic, with smooth camera moves and elegant text.",
+      credit: "Own 3D animation. Concept ad, not a client project.",
+      videoUrl: "/videos/3d-chocolate-ad.mp4",
+      thumbnail: "/posters/3d-chocolate-ad.jpg",
+    },
     {
       title: "Flow Music: A Song from One Prompt — Hinglish Reel",
       category: "Motion Graphics",
@@ -179,39 +201,6 @@ export const site = {
       thumbnail: "/thumbs/ai-agent-reel.jpg",
     },
     {
-      title: "PULSE — 3D Controller Ad",
-      category: "3D",
-      orientation: "vertical",
-      short: "Vertical 3D product ad: a game controller in blue neon light.",
-      description:
-        "A 30-second vertical 3D product ad for a game controller called PULSE. The controller floats and turns through beams of blue neon light on a dark stage, with slow, dramatic camera moves built for Reels and Shorts.",
-      credit: "Own 3D animation.",
-      videoUrl: "https://drive.google.com/file/d/16wKqg0UZRiyUAbl7d1KQ2pgJjxtzuhOf/view",
-      thumbnail: "/thumbs/pulse-3d-ad.jpg",
-    },
-    {
-      title: "Velvo Chocolate Cola — 3D Product Ad",
-      category: "3D",
-      orientation: "horizontal",
-      short: "3D product ad for a chocolate cola: bottle reveal, liquid chocolate and fizz.",
-      description:
-        "A 30-second 3D product ad for a chocolate cola called Velvo: a dark bottle reveal, flowing liquid chocolate, falling cocoa beans and rising bubbles, ending on the logo. Warm, premium and cinematic, with smooth camera moves and elegant text.",
-      credit: "Own 3D animation. Concept ad, not a client project.",
-      videoUrl: "/videos/3d-chocolate-ad.mp4",
-      thumbnail: "/posters/3d-chocolate-ad.jpg",
-    },
-    {
-      title: "Royal Palace Courtyard — 3D Cinematic",
-      category: "3D",
-      orientation: "horizontal",
-      short: "Cinematic 3D flythrough of a Rajasthani-style palace courtyard in golden light.",
-      description:
-        "A 10-second cinematic 3D flythrough of a Rajasthani-style palace courtyard: domed pavilions, arches, carved balconies and hanging vines. Warm golden sunlight, soft haze and slow, smooth camera moves.",
-      credit: "Own 3D animation.",
-      videoUrl: "/videos/3d-palace.mp4",
-      thumbnail: "/posters/3d-palace.jpg",
-    },
-    {
       title: "Podcast Re-edit",
       category: "Podcast",
       orientation: "horizontal",
@@ -232,6 +221,17 @@ export const site = {
       credit: "Own edit. Practice podcast intro, not a client project.",
       videoUrl: "/videos/podcast-intro.mp4",
       thumbnail: "/posters/podcast-intro.jpg",
+    },
+    {
+      title: "Royal Palace Courtyard — 3D Cinematic",
+      category: "3D",
+      orientation: "horizontal",
+      short: "Cinematic 3D flythrough of a Rajasthani-style palace courtyard in golden light.",
+      description:
+        "A 10-second cinematic 3D flythrough of a Rajasthani-style palace courtyard: domed pavilions, arches, carved balconies and hanging vines. Warm golden sunlight, soft haze and slow, smooth camera moves.",
+      credit: "Own 3D animation.",
+      videoUrl: "/videos/3d-palace.mp4",
+      thumbnail: "/posters/3d-palace.jpg",
     },
   ],
 
@@ -263,7 +263,8 @@ export const site = {
 
   // ---------- CAPABILITIES ----------
   capabilities: [
-    { title: "Video Editing", text: "Clean, engaging edits for YouTube, documentaries, shorts and ads.", icon: "film" },
+    { title: "3D Product Ads", text: "Product reveals, liquids, light and camera moves that make D2C products look premium.", icon: "layers" },
+    { title: "Video Editing", text: "Clean, engaging edits for ads, Reels, Shorts and YouTube.", icon: "film" },
     { title: "Motion Graphics & Keyframes", text: "Animated text, smooth keyframes and transitions that guide the eye.", icon: "motion" },
     { title: "Storytelling & Pacing", text: "Strong hooks and rhythm that keep viewers watching till the end.", icon: "story" },
     { title: "Sound Design & Colour Grading", text: "Music, SFX and colour that set the right mood.", icon: "sound" },
@@ -299,14 +300,14 @@ export const site = {
       // <-- EDIT these lines in your own words
       "Hi, I'm Ansh Srivastava. I've been editing videos for 5+ years.",
       "I also do web design and web development, and I use AI tools to work faster.",
-      "I don't have clients yet — I'm open to my first freelance projects. If you need a video edited or a website built, let's talk.",
+      "I make 3D product ads and motion-graphics promos for brands and apps. Ads start at ₹8,000. If you need ads for your brand, let's talk.",
     ],
   },
 
   // ---------- CONTACT ----------
   contact: {
     heading: ["Let's create", "something", "extraordinary"],
-    text: "I'm currently available for freelance projects and collaborations. New clients can start with a small paid first project.",
+    text: "I'm available for 3D product ads and motion-graphics projects. Ads start at ₹8,000 per ad, and new clients can start with one small paid ad.",
     email: EMAIL, //                            (set at the top of this file)
     emailSubject: EMAIL_SUBJECT,
     location: "", //                            <-- optional: your city (leave "" to hide)
