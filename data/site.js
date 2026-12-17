@@ -45,7 +45,6 @@ export const site = {
     { value: "5+", label: "Years Editing", icon: "sparkle" },
     { value: "3D", label: "Product Ads + Motion", icon: "layers" },
     { value: "Mobile", label: "First Workflow", icon: "phone" },
-    { value: "9:16", label: "Reels-Ready Ads", icon: "globe" },
   ],
 
   // ---------- WORK / VIDEOS ----------
