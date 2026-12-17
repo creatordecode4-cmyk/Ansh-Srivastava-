@@ -24,7 +24,7 @@ export const site = {
   seo: {
     title: "Ansh Srivastava — 3D Product Ads & Motion Graphics",
     description:
-      "3D product ads for D2C brands, plus motion-graphics promos for SaaS and AI apps. Built for Reels and Meta ads. Ads start at ₹8,000.", // <-- EDIT
+      "3D product ads for D2C brands, plus motion-graphics promos for SaaS and AI apps. Built for Reels and Meta ads.", // <-- EDIT
   },
 
   // ---------- HERO ----------
@@ -45,7 +45,7 @@ export const site = {
     { value: "5+", label: "Years Editing", icon: "sparkle" },
     { value: "3D", label: "Product Ads + Motion", icon: "layers" },
     { value: "Mobile", label: "First Workflow", icon: "phone" },
-    { value: "₹8,000", label: "Starting Price per Ad", icon: "globe" },
+    { value: "9:16", label: "Reels-Ready Ads", icon: "globe" },
   ],
 
   // ---------- WORK / VIDEOS ----------
@@ -300,14 +300,14 @@ export const site = {
       // <-- EDIT these lines in your own words
       "Hi, I'm Ansh Srivastava. I've been editing videos for 5+ years.",
       "I also do web design and web development, and I use AI tools to work faster.",
-      "I make 3D product ads and motion-graphics promos for brands and apps. Ads start at ₹8,000. If you need ads for your brand, let's talk.",
+      "I make 3D product ads and motion-graphics promos for brands and apps. If you need ads for your brand, let's talk.",
     ],
   },
 
   // ---------- CONTACT ----------
   contact: {
     heading: ["Let's create", "something", "extraordinary"],
-    text: "I'm available for 3D product ads and motion-graphics projects. Ads start at ₹8,000 per ad, and new clients can start with one small paid ad.",
+    text: "I'm available for 3D product ads and motion-graphics projects. New clients can start with one small paid ad.",
     email: EMAIL, //                            (set at the top of this file)
     emailSubject: EMAIL_SUBJECT,
     location: "", //                            <-- optional: your city (leave "" to hide)
